@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Arquivos temporários do projeto
+*.bak
+*.tmp
+~$*
+
+# PDFs originais do analisador (não versionar - têm dados sensíveis)
+*.pdf
+*.csv
+
+# Exceto se forem template
+!_template/*
